@@ -17,7 +17,7 @@
     "sequence": [
         "Magento_Store"
     ],
-    "phpcs_severity": "8",
-    "phpstan_level": "5",
+    "phpcs_severity": "6",
+    "phpstan_level": "9",
     "components": []
 }
