@@ -1,10 +1,10 @@
-# Yireo_Rtl
+# LokiCheckout_Rtl
 
 <!-- badges.specs.start -->
 ![Magento version](https://img.shields.io/badge/Magento-2.4.6%20%7C%202.4.9-orange)
 ![PHP version](https://img.shields.io/badge/PHP-8.2%E2%80%938.5-777BB4)
 ![License](https://img.shields.io/badge/License-OSL--3.0-blue)
-![Latest Version](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/-/badges/release.svg)
+![Latest Version](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/-/badges/release.svg)
 <!-- badges.specs.end -->
 
 > This module adds RTL support to Magento 2. It adds in a `dir="rtl"` attribute to the `<html>` tag.
@@ -14,12 +14,12 @@
 ## Installation
 Install this package via composer:
 ```bash
-composer require yireo/magento2-rtl
+composer require loki-checkout/magento2-rtl
 ```
 
 Next, enable this module:
 ```bash
-bin/magento module:enable Yireo_Rtl
+bin/magento module:enable LokiCheckout_Rtl
 ```
 
 ## Usage
@@ -36,9 +36,9 @@ To test this out, we have gone through the following steps:
 ## Current status
 
 <!-- badges.test.start -->
-[![Static Tests](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/badges/main/pipeline.svg?job=static-tests)](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/-/pipelines)
-[![Unit Tests](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/badges/main/pipeline.svg?job=unit-tests)](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/-/pipelines)
-[![Integration Tests](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/badges/main/pipeline.svg?job=integration-tests)](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/-/pipelines)
-[![Playwright](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/badges/main/pipeline.svg?job=playwright)](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/-/pipelines)
-[![DI Compilation](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/badges/main/pipeline.svg?job=compile)](https://gitlab.yireo.com/loki-checkout/Yireo_Rtl/-/pipelines)
+[![Static Tests](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/badges/main/pipeline.svg?job=static-tests)](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/-/pipelines)
+[![Unit Tests](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/badges/main/pipeline.svg?job=unit-tests)](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/-/pipelines)
+[![Integration Tests](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/badges/main/pipeline.svg?job=integration-tests)](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/-/pipelines)
+[![Playwright](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/badges/main/pipeline.svg?job=playwright)](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/-/pipelines)
+[![DI Compilation](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/badges/main/pipeline.svg?job=compile)](https://gitlab.loki-extensions.com/loki-checkout/LokiCheckout_Rtl/-/pipelines)
 <!-- badges.test.end -->
