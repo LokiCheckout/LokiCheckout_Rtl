@@ -7,18 +7,14 @@ use Magento\Framework\Event\ObserverInterface;
 use Magento\Framework\Locale\ResolverInterface;
 use Magento\Framework\View\Page\Config as PageConfig;
 
-
 class AddDirSupportToHtml implements ObserverInterface
 {
-    private $localeResolver;
-    private $pageConfig;
+    private const RTL_LANGUAGES = ['ar', 'arc', 'dv', 'fa', 'ha', 'he', 'khw', 'ks', 'ku', 'ps', 'ur', 'yi'];
 
     public function __construct(
-        ResolverInterface $localeResolver,
-        PageConfig $pageConfig
+        private readonly ResolverInterface $localeResolver,
+        private readonly PageConfig $pageConfig
     ) {
-        $this->localeResolver = $localeResolver;
-        $this->pageConfig = $pageConfig;
     }
 
     /**
@@ -26,15 +22,11 @@ class AddDirSupportToHtml implements ObserverInterface
      */
     public function execute(Observer $observer)
     {
-        $currentLang = strtolower(substr($this->localeResolver->getLocale(), 0, 2));
+        $language = strtolower(explode('_', (string)$this->localeResolver->getLocale())[0]);
+        if (!in_array($language, self::RTL_LANGUAGES, true)) {
+            return;
+        }
 
-        // @todo: Make this configurable
-        $rtlLanguages = array('ar', 'arc', 'dv', 'fa', 'ha', 'he', 'khw', 'ks', 'ku', 'ps', 'ur', 'yi');
-        $isRtl = in_array($currentLang, $rtlLanguages);
-        $this->pageConfig->setElementAttribute(
-            PageConfig::ELEMENT_TYPE_HTML,
-            'dir',
-            $isRtl ? 'rtl' : 'ltr'
-        );
+        $this->pageConfig->setElementAttribute(PageConfig::ELEMENT_TYPE_HTML, 'dir', 'rtl');
     }
 }
